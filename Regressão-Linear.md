@@ -1,0 +1,1 @@
+### [Introdução](https://github.com/ricmed/artigos/blob/main/0001-introducao_regressao_linear.md)
